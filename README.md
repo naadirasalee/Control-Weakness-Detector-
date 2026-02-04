@@ -29,7 +29,7 @@ It demonstrates how structured logic and visuals can help auditors prioritise ar
 
 ## Use case
 This project is relevant for:
-- IT Audit
+- IT Risk Analysis
 - Technology Risk
 - Internal Audit
 - Governance, Risk, and Compliance (GRC)
